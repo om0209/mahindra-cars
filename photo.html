@@ -1,0 +1,65 @@
+<head>
+ 
+<header>
+          
+<meta charset="UTF-8">
+   
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+   
+ <title>Navigation</title>
+    
+ <link rel="stylesheet" href="jay.css">
+</head>
+        <div id="navbar">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="photo.html">PHOTO</a></li>
+                <li><a href="about.html">ABOUT US</a></li>
+            </ul>
+            <ol>
+                <li><a href="shop.html">SHOP</a></li>
+                <li><a href="contact.html">CONTACT US</a></li>
+                <li><a href="feedback.html">FEEDBACK</a></li>
+            </ol>
+        </div>
+    <body>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+<h1 align="center">MAHINDRA POPULAR VEHICALS</h1>
+<script language="Javascript">
+var i= 0;
+var path = new Array();
+
+
+path[0]="allcars.jpg";
+path[1]="thar.jpg";
+path[2]="bolero.jpg";
+path[3]="xuv.jpg";
+path[4]="scorpion.jpeg";
+
+
+
+function swapImage()
+{
+   document.slide.src = path[i];
+   if(i< path.length-1)
+     i++;
+   else
+    i = 0;
+    setTimeout("swapImage()",2000);
+}
+window.onload=swapImage;
+</script>
+<center><img height="500" name="slide" src="INDIA.jpg" width="600" /></center>
+</body>
+</html>
